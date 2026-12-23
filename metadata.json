@@ -1,0 +1,6 @@
+{
+  "name": "ProgressView 3D",
+  "description": "Futuristic 3D student academic progress monitoring and management system with Admin, Teacher, and Student portals, analytics, attendance, marks, timetable, placements, achievements, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
